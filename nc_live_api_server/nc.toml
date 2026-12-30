@@ -1,0 +1,8 @@
+[package]
+name = "nc_live_api_server"
+version = "0.1.0"
+entry = "src/main.nc"
+
+[policy]
+allow = ["IO", "Net"]
+deny = ["Proc", "FS.Read", "FS.Write", "FFI", "Env"]

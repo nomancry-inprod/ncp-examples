@@ -1,0 +1,15 @@
+[package]
+name = "http_conditional_kit"
+version = "0.1.0"
+entry = "lib.nc"
+
+[dependencies]
+http_etag = "../../packages/http_etag/lib.nc"
+content_negotiation = "../../packages/content_negotiation/lib.nc"
+http_cache_control = "../../packages/http_cache_control/lib.nc"
+http_range = "../../packages/http_range/lib.nc"
+health_probe = "../../packages/health_probe/lib.nc"
+http_problem = "../../packages/http_problem/lib.nc"
+
+[policy]
+allow = []

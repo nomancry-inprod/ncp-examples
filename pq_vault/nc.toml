@@ -1,0 +1,10 @@
+[package]
+name = "pq_vault"
+version = "0.1.0"
+entry = "src/main.nc"
+
+[policy]
+deny = ["Proc", "Net.Http", "Net.Https", "FFI"]
+
+[dependencies]
+kv_wal = "../../packages/kv_wal/lib.nc"

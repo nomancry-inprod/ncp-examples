@@ -1,0 +1,15 @@
+[package]
+name = "backend_stack_kit"
+version = "0.1.0"
+entry = "main.nc"
+
+[dependencies]
+db_migrate = "../../packages/db_migrate/lib.nc"
+sql_builder = "../../packages/sql_builder/sql_builder.nc"
+http_router = "../../packages/http_router/lib.nc"
+http_guard = "../../packages/http_guard/lib.nc"
+db_pool = "../../packages/db_pool/lib.nc"
+env_config = "../../packages/env_config/lib.nc"
+
+[policy]
+allow = ["IO", "Net.Listen", "Deception.Tarpit"]

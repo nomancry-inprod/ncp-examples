@@ -1,0 +1,21 @@
+[package]
+name = "zero_trust_edge_kit"
+version = "0.1.0"
+entry = "lib.nc"
+
+[dependencies]
+http_method_override = "../../packages/http_method_override/lib.nc"
+http_security_headers = "../../packages/http_security_headers/lib.nc"
+log_redaction = "../../packages/log_redaction/lib.nc"
+multipart = "../../packages/multipart/lib.nc"
+session_manage = "../../packages/session_manage/lib.nc"
+http_forwarded = "../../packages/http_forwarded/lib.nc"
+circuit_breaker = "../../packages/circuit_breaker/lib.nc"
+csrf_policy = "../../packages/csrf_policy/lib.nc"
+tenant_isolation = "../../packages/tenant_isolation/lib.nc"
+mime_sniff = "../../packages/mime_sniff/lib.nc"
+structured_log = "../../packages/structured_log/lib.nc"
+http_problem = "../../packages/http_problem/lib.nc"
+
+[policy]
+allow = []

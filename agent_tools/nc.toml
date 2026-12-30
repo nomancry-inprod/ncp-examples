@@ -1,0 +1,19 @@
+[package]
+name = "agent_tools"
+version = "0.1.0"
+entry = "main.nc"
+
+[dependencies]
+cli_args = "../../packages/cli_args/lib.nc"
+jsonrpc = "../../packages/jsonrpc/lib.nc"
+yaml = "../../packages/yaml/lib.nc"
+md = "../../packages/md/lib.nc"
+diff = "../../packages/diff/lib.nc"
+
+[policy]
+allow = ["IO", "CLI", "FS.Read"]
+deny = ["FS.Write", "Proc", "Net.Http", "Net.Https", "Net.Listen", "Env", "FFI"]
+allow_paths = ["docs"]
+allow_cmds = []
+allow_env = []
+allow_hosts = []
