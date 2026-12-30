@@ -1,7 +1,7 @@
 mod nc_c10k_prod_server
 
 // Production Edge Gateway & Telemetry Service (Wave 16 Track 10)
-// Demonstrates Nomancry v4.4.0 + Wave 15 features:
+// Demonstrates Nomancry v0.0.41 + Wave 15 features:
 //   - `dyn Trait` middleware/handler dispatch
 //   - Zero-alloc `vec.iter()` fusion pipeline for request metrics
 //   - `Result`/`Option` combinators + `backtrace_capture()`

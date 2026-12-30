@@ -10,7 +10,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 # Assumes `nc` compiler binary is installed or copied into /usr/local/bin/nc
 # Replace with your release download or source build step as needed.
-COPY --from=ghcr.io/nomancry-inprod/nc:v4.4.0 /usr/local/bin/nc /usr/local/bin/nc
+COPY --from=ghcr.io/nomancry-inprod/nc:v0.0.41 /usr/local/bin/nc /usr/local/bin/nc
 
 # Build context is the repository root so the path dependencies under
 # packages/ resolve from examples/api_service_kit/nc.toml.
