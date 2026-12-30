@@ -1,7 +1,0 @@
-module=main
-source_hash=1baca9eab8496ad2a81e32f02961385553a52e0181db535478e504847a1918a9
-pub_fns=9
-pub_structs=2
-pub_enums=0
-capabilities=IO,Net.Listen
-timestamp=1798537059

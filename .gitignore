@@ -1,0 +1,7 @@
+**/.nc/
+**/.nc-cache/
+**/target/
+**/data/*.db*
+**/data/*.jsonl
+*.log
+.DS_Store

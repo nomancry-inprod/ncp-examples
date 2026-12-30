@@ -1,0 +1,16 @@
+# ncp-examples
+
+> Reference applications, starter kits, and integration examples for Nomancry (`nc`).
+
+## Overview
+
+- Contains production-style starter kits (`api_service_kit`, `api_gateway_kit`, `production_service`, `prod_mcp_gateway`, `nc_c10k_prod_server`, `agent_tools`) and focused feature showcases (`nc_wave15_showcase`).
+- Targets `nomancry-inprod/nomancry` (`v4.4.0`) and `nomancry-inprod/ncp-packages`.
+- Intentional negative-test files (`bad_*.nc`, `buggy_contract.nc`, `cycle_*.nc`) are preserved as test fixtures.
+
+## Links
+
+- README: https://github.com/nomancry-inprod/ncp-examples/blob/main/README.md
+- Packages: https://github.com/nomancry-inprod/ncp-packages
+- Compiler: https://github.com/nomancry-inprod/nomancry
+- Ecosystem portal: https://github.com/nomancry-inprod/.github
