@@ -39,4 +39,4 @@ pipeline_total=1720 net_cents=42950
 async_batch_score=1529 label=ord-101:platinum
 ```
 
-See [`docs/WAVE15_TYPE_SYSTEM_AND_ERGONOMICS.md`](../../docs/WAVE15_TYPE_SYSTEM_AND_ERGONOMICS.md) for the full compiler & runtime specification.
+See the historical Wave 15 type system and ergonomics notes (`WAVE15_TYPE_SYSTEM_AND_ERGONOMICS.md` in `nomancry` history) for compiler and runtime details.

@@ -1,6 +1,6 @@
 # api_gateway_kit
 
-Zero-capability (`allow = []`) pure integration package composing the Phase A + B packages from [`packages/`](../../packages/):
+Zero-capability (`allow = []`) pure integration package composing the Phase A + B packages from [`packages/`](https://github.com/nomancry-inprod/ncp-packages):
 
 - `otel_trace`: W3C `traceparent` parsing and deterministic child span derivation
 - `auth_claims`, JWT claims validation (`alg`, `iss`, `aud`, `exp`, `nbf`) and RBAC role/scope matching

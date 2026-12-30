@@ -90,7 +90,7 @@ pub fn env_i64_or(key: str, default_val: i64, min_val: i64, max_val: i64) -> i64
 pub fn load_config() -> GatewayConfig
     uses [Env]
 {
-    return GatewayConfig { host: env_str_or("GATEWAY_HOST", "127.0.0.1"), port: env_i64_or("GATEWAY_PORT", 18090, 1, 65535), max_requests: env_i64_or("GATEWAY_MAX_REQUESTS", 0, 0, 10000000), rate_capacity: env_i64_or("GATEWAY_RATE_CAPACITY", 10, 1, 100000), rate_refill_per_sec: env_i64_or("GATEWAY_RATE_REFILL_PER_SEC", 2, 1, 10000), audit_path: env_str_or("GATEWAY_AUDIT_PATH", "./data/audit.jsonl"), jwt_iss: env_str_or("GATEWAY_JWT_ISS", "https://auth.benthica.local"), jwt_aud: env_str_or("GATEWAY_JWT_AUD", "nc-mcp-gateway"), log_level_name: env_str_or("GATEWAY_LOG_LEVEL", "info") }
+    return GatewayConfig { host: env_str_or("GATEWAY_HOST", "127.0.0.1"), port: env_i64_or("GATEWAY_PORT", 18090, 1, 65535), max_requests: env_i64_or("GATEWAY_MAX_REQUESTS", 0, 0, 10000000), rate_capacity: env_i64_or("GATEWAY_RATE_CAPACITY", 10, 1, 100000), rate_refill_per_sec: env_i64_or("GATEWAY_RATE_REFILL_PER_SEC", 2, 1, 10000), audit_path: env_str_or("GATEWAY_AUDIT_PATH", "./data/audit.jsonl"), jwt_iss: env_str_or("GATEWAY_JWT_ISS", "https://auth.nomancry.local"), jwt_aud: env_str_or("GATEWAY_JWT_AUD", "nc-mcp-gateway"), log_level_name: env_str_or("GATEWAY_LOG_LEVEL", "info") }
 }
 
 pub fn initial_metrics(now_ms: i64) -> GatewayMetrics {

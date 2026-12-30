@@ -123,7 +123,7 @@ code=$(curl -s -o "${body_file}" -w "%{http_code}" -X POST "http://127.0.0.1:${P
 echo "  PASS: missing bearer token -> 401"
 
 # Sign real HS256 JWT + craft a tampered-signature JWT
-VALID_TOKEN="$(sign_hs256_jwt "${JWT_SECRET}" '{"alg":"HS256","typ":"JWT"}' '{"sub":"mcp-agent","iss":"https://auth.benthica.local","aud":"nc-mcp-gateway"}')"
+VALID_TOKEN="$(sign_hs256_jwt "${JWT_SECRET}" '{"alg":"HS256","typ":"JWT"}' '{"sub":"mcp-agent","iss":"https://auth.nomancry.local","aud":"nc-mcp-gateway"}')"
 TAMPERED_TOKEN="${VALID_TOKEN%?}X"
 if [[ "${TAMPERED_TOKEN}" == "${VALID_TOKEN}" ]]; then
     TAMPERED_TOKEN="${VALID_TOKEN%?}Y"

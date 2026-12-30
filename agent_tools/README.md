@@ -50,4 +50,4 @@ echo '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | nc run --manifest nc.tom
 
 It is not a full MCP server: it has no `initialize` handshake.
 
-The example uses the [`jsonrpc`](../../packages/jsonrpc/README.md), [`yaml`](../../packages/yaml/README.md), [`md`](../../packages/md/README.md) and [`diff`](../../packages/diff/README.md) packages.
+The example uses the [`jsonrpc`](https://github.com/nomancry-inprod/ncp-packages/blob/main/jsonrpc/README.md), [`yaml`](https://github.com/nomancry-inprod/ncp-packages/blob/main/yaml/README.md), [`md`](https://github.com/nomancry-inprod/ncp-packages/blob/main/md/README.md) and [`diff`](https://github.com/nomancry-inprod/ncp-packages/blob/main/diff/README.md) packages.
