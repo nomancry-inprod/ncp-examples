@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.jpg" alt="ncp-examples" width="220" />
+</p>
+
 # ncp-examples
 
 Standalone example projects, kits, and single-file programs extracted from [nomancry](https://github.com/nomancry-inprod/nomancry).
