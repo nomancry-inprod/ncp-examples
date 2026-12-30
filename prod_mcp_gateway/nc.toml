@@ -4,10 +4,10 @@ version = "0.1.0"
 entry = "src/main.nc"
 
 [dependencies]
-jwt_policy = "../../packages/jwt_policy/lib.nc"
-structured_log = "../../packages/structured_log/lib.nc"
-health_probe = "../../packages/health_probe/lib.nc"
-rate_limit = "../../packages/rate_limit/lib.nc"
+jwt_policy = "../../ncp-packages/jwt_policy/lib.nc"
+structured_log = "../../ncp-packages/structured_log/lib.nc"
+health_probe = "../../nomancry/packages/health_probe/lib.nc"
+rate_limit = "../../nomancry/packages/rate_limit/lib.nc"
 
 [policy]
 allow = ["IO", "Net.Listen", "FS.Read", "FS.Write", "Clock", "Env"]

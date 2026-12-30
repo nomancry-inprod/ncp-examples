@@ -7,4 +7,4 @@ entry = "src/main.nc"
 deny = ["Proc", "Net.Http", "Net.Https", "FFI"]
 
 [dependencies]
-kv_wal = "../../packages/kv_wal/lib.nc"
+kv_wal = "../../ncp-packages/kv_wal/lib.nc"

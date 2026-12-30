@@ -4,16 +4,16 @@ version = "0.1.0"
 entry = "lib.nc"
 
 [dependencies]
-ip_cidr = "../../packages/ip_cidr/lib.nc"
-oauth_scope = "../../packages/oauth_scope/lib.nc"
-url_ssrf_guard = "../../packages/url_ssrf_guard/lib.nc"
-json_patch_guard = "../../packages/json_patch_guard/lib.nc"
-graphql_guard = "../../packages/graphql_guard/lib.nc"
-audit_event = "../../packages/audit_event/lib.nc"
-http_problem = "../../packages/http_problem/lib.nc"
-sbom_manifest = "../../packages/sbom_manifest/lib.nc"
-nc_connectors = "../../packages/nc_connectors/lib.nc"
-nc_reflex = "../../packages/nc_reflex/lib.nc"
+ip_cidr = "../../ncp-packages/ip_cidr/lib.nc"
+oauth_scope = "../../ncp-packages/oauth_scope/lib.nc"
+url_ssrf_guard = "../../ncp-packages/url_ssrf_guard/lib.nc"
+json_patch_guard = "../../ncp-packages/json_patch_guard/lib.nc"
+graphql_guard = "../../ncp-packages/graphql_guard/lib.nc"
+audit_event = "../../ncp-packages/audit_event/lib.nc"
+http_problem = "../../nomancry/packages/http_problem/lib.nc"
+sbom_manifest = "../../ncp-packages/sbom_manifest/lib.nc"
+nc_connectors = "../../ncp-packages/nc_connectors/lib.nc"
+nc_reflex = "../../nomancry/packages/nc_reflex/lib.nc"
 
 [policy]
 allow = []

@@ -2,7 +2,7 @@
 
 [[dependency]]
 name = "circuit_breaker"
-path = "../../packages/circuit_breaker/lib.nc"
+path = "../../ncp-packages/circuit_breaker/lib.nc"
 version = "0.1.0"
 checksum = "sha256:34fac1e00e67f94c13dba0bc2eb79b30441170adc287607b39eac266f5957cc9"
 hash = "fnv1a64:228766f1ac25d453"
@@ -10,7 +10,7 @@ capabilities = []
 
 [[dependency]]
 name = "csrf_policy"
-path = "../../packages/csrf_policy/lib.nc"
+path = "../../ncp-packages/csrf_policy/lib.nc"
 version = "0.1.0"
 checksum = "sha256:9dcc16c4d9ecd84936336f6b92b10e3c0da62258c3866824c7ea93c14138fe83"
 hash = "fnv1a64:90a3f71b585d92f2"
@@ -18,7 +18,7 @@ capabilities = []
 
 [[dependency]]
 name = "http_forwarded"
-path = "../../packages/http_forwarded/lib.nc"
+path = "../../ncp-packages/http_forwarded/lib.nc"
 version = "0.1.0"
 checksum = "sha256:6fc75bdad7ab6ff896f6ec2f73eb837882f68e1360dce354046c148de4de7e1e"
 hash = "fnv1a64:62e185651c94cf3f"
@@ -26,7 +26,7 @@ capabilities = []
 
 [[dependency]]
 name = "http_method_override"
-path = "../../packages/http_method_override/lib.nc"
+path = "../../ncp-packages/http_method_override/lib.nc"
 version = "0.1.0"
 checksum = "sha256:81a102828f688307501e4c965f3e6793a2ceda17116bf900055d5ac589a5d480"
 hash = "fnv1a64:8c1fd2304ed70b83"
@@ -34,7 +34,7 @@ capabilities = []
 
 [[dependency]]
 name = "http_problem"
-path = "../../packages/http_problem/lib.nc"
+path = "../../nomancry/packages/http_problem/lib.nc"
 version = "0.1.0"
 checksum = "sha256:9403628bb90541ad4a75abce5708a5d8a36bb0ae09693862863d3cf0c2562742"
 hash = "fnv1a64:d770beee52cc10e5"
@@ -42,7 +42,7 @@ capabilities = []
 
 [[dependency]]
 name = "http_security_headers"
-path = "../../packages/http_security_headers/lib.nc"
+path = "../../nomancry/packages/http_security_headers/lib.nc"
 version = "0.1.0"
 checksum = "sha256:575a87c2e4739f2992edf02930ebe2e4d8fc7801b315c5ddc0058d769fb225d9"
 hash = "fnv1a64:5ad287e46ef7c5ac"
@@ -50,7 +50,7 @@ capabilities = []
 
 [[dependency]]
 name = "log_redaction"
-path = "../../packages/log_redaction/lib.nc"
+path = "../../ncp-packages/log_redaction/lib.nc"
 version = "0.1.0"
 checksum = "sha256:2f50525ef83962c10b31738cf8fd537df56ab08f772d1cd64470a2d68f6e537b"
 hash = "fnv1a64:60860bb00289652f"
@@ -58,7 +58,7 @@ capabilities = []
 
 [[dependency]]
 name = "mime_sniff"
-path = "../../packages/mime_sniff/lib.nc"
+path = "../../ncp-packages/mime_sniff/lib.nc"
 version = "0.1.0"
 checksum = "sha256:a814efbe912d8a298b9c95945ded442c7465bc47c742281b8489a0cdbe55bda6"
 hash = "fnv1a64:a41d47f8ec6af705"
@@ -66,7 +66,7 @@ capabilities = []
 
 [[dependency]]
 name = "multipart"
-path = "../../packages/multipart/lib.nc"
+path = "../../ncp-packages/multipart/lib.nc"
 version = "0.1.0"
 checksum = "sha256:d7fb90f4c17151643670626266fc9250cccd98e310571cb73e0658a0c90d43f5"
 hash = "fnv1a64:42925cb5e171cdaf"
@@ -74,7 +74,7 @@ capabilities = []
 
 [[dependency]]
 name = "session_manage"
-path = "../../packages/session_manage/lib.nc"
+path = "../../ncp-packages/session_manage/lib.nc"
 version = "0.1.0"
 checksum = "sha256:ad08521f6706319120a2dcd9239f0e58d2feaf8040dc2620a8cb93af47e33a2c"
 hash = "fnv1a64:232947bd957d90a1"
@@ -82,7 +82,7 @@ capabilities = ["Crypto.Rng"]
 
 [[dependency]]
 name = "structured_log"
-path = "../../packages/structured_log/lib.nc"
+path = "../../ncp-packages/structured_log/lib.nc"
 version = "0.1.0"
 checksum = "sha256:4a7bceb7111d93ccf3099a0aec5ebe52a41ee6d8f510835c6c7166e614ed404a"
 hash = "fnv1a64:5937d3455dfd2b23"
@@ -90,7 +90,7 @@ capabilities = []
 
 [[dependency]]
 name = "tenant_isolation"
-path = "../../packages/tenant_isolation/lib.nc"
+path = "../../ncp-packages/tenant_isolation/lib.nc"
 version = "0.1.0"
 checksum = "sha256:f8f584865d7743cd16b631ea6b99e72fcaa2fc94386d6e5a2fd5c38faef74fe5"
 hash = "fnv1a64:883385d4de0dadc4"

@@ -4,12 +4,12 @@ version = "0.1.0"
 entry = "lib.nc"
 
 [dependencies]
-http_etag = "../../packages/http_etag/lib.nc"
-content_negotiation = "../../packages/content_negotiation/lib.nc"
-http_cache_control = "../../packages/http_cache_control/lib.nc"
-http_range = "../../packages/http_range/lib.nc"
-health_probe = "../../packages/health_probe/lib.nc"
-http_problem = "../../packages/http_problem/lib.nc"
+http_etag = "../../ncp-packages/http_etag/lib.nc"
+content_negotiation = "../../ncp-packages/content_negotiation/lib.nc"
+http_cache_control = "../../ncp-packages/http_cache_control/lib.nc"
+http_range = "../../ncp-packages/http_range/lib.nc"
+health_probe = "../../nomancry/packages/health_probe/lib.nc"
+http_problem = "../../nomancry/packages/http_problem/lib.nc"
 
 [policy]
 allow = []
