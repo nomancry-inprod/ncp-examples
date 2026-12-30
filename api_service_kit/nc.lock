@@ -2,7 +2,7 @@
 
 [[dependency]]
 name = "env_config"
-path = "../../packages/env_config/lib.nc"
+path = "../../nomancry/packages/env_config/lib.nc"
 version = "0.1.0"
 checksum = "sha256:0381edd9be59a15cb222057a4a146a91a5971c9a94e7a4e58d49ad0e39fac7f5"
 hash = "fnv1a64:ee32e42f4a774a95"
@@ -10,7 +10,7 @@ capabilities = []
 
 [[dependency]]
 name = "http_client"
-path = "../../packages/http_client/lib.nc"
+path = "../../ncp-packages/http_client/lib.nc"
 version = "0.1.0"
 checksum = "sha256:a431e44d5ab522f0014189974d917252cf720fc456640036f49b2e55bd145959"
 hash = "fnv1a64:a8a520d90f04119c"
@@ -18,7 +18,7 @@ capabilities = ["Net.Listen"]
 
 [[dependency]]
 name = "http_guard"
-path = "../../packages/http_guard/lib.nc"
+path = "../../ncp-packages/http_guard/lib.nc"
 version = "0.1.0"
 checksum = "sha256:6aa77e78fa06240e9c0d547155d8258fb44ca9edebc4091f8e44e20e31506f7b"
 hash = "fnv1a64:27d8f60dda31b3f7"
@@ -26,7 +26,7 @@ capabilities = []
 
 [[dependency]]
 name = "http_router"
-path = "../../packages/http_router/lib.nc"
+path = "../../nomancry/packages/http_router/lib.nc"
 version = "0.1.0"
 checksum = "sha256:8ea0918f36d692c96ed961eb8d3c388a89786ed44416ac3163fc2cc43ececba3"
 hash = "fnv1a64:f9d8f05ea0e79904"
@@ -34,7 +34,7 @@ capabilities = ["Deception.Tarpit"]
 
 [[dependency]]
 name = "obs_log"
-path = "../../packages/obs_log/lib.nc"
+path = "../../nomancry/packages/obs_log/lib.nc"
 version = "0.1.0"
 checksum = "sha256:98dbda465ed33588b60d7edabcab7024e6f853d22f63b8979340bca487109471"
 hash = "fnv1a64:e65f053e6ca8a8c1"
@@ -42,7 +42,7 @@ capabilities = []
 
 [[dependency]]
 name = "openapi"
-path = "../../packages/openapi/lib.nc"
+path = "../../nomancry/packages/openapi/lib.nc"
 version = "0.1.0"
 checksum = "sha256:45cfe12d4c134c8df8ba16eb687543371468af8f79217f866df09a793be18c98"
 hash = "fnv1a64:a0c494cd7967c042"

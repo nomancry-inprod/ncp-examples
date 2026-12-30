@@ -2,7 +2,7 @@
 
 [[dependency]]
 name = "audit_event"
-path = "../../packages/audit_event/lib.nc"
+path = "../../ncp-packages/audit_event/lib.nc"
 version = "0.1.0"
 checksum = "sha256:0c77794d00e34dd027dd927217c538696d545c48195e021ff6af426d83c207a4"
 hash = "fnv1a64:bb0e94173828236f"
@@ -10,7 +10,7 @@ capabilities = []
 
 [[dependency]]
 name = "graphql_guard"
-path = "../../packages/graphql_guard/lib.nc"
+path = "../../ncp-packages/graphql_guard/lib.nc"
 version = "0.1.0"
 checksum = "sha256:a65de6ca44a8e03ab207427b32095f33ce4d22842fcd7aed79cae65858589cf6"
 hash = "fnv1a64:1e5b1fcb13a7c56c"
@@ -18,7 +18,7 @@ capabilities = []
 
 [[dependency]]
 name = "http_problem"
-path = "../../packages/http_problem/lib.nc"
+path = "../../nomancry/packages/http_problem/lib.nc"
 version = "0.1.0"
 checksum = "sha256:9403628bb90541ad4a75abce5708a5d8a36bb0ae09693862863d3cf0c2562742"
 hash = "fnv1a64:d770beee52cc10e5"
@@ -26,7 +26,7 @@ capabilities = []
 
 [[dependency]]
 name = "ip_cidr"
-path = "../../packages/ip_cidr/lib.nc"
+path = "../../ncp-packages/ip_cidr/lib.nc"
 version = "0.1.0"
 checksum = "sha256:215387a044816c5651cb1805e4d420acd3cc362305e8a4f0314be2ba6fecfc57"
 hash = "fnv1a64:cf2b684333229db2"
@@ -34,7 +34,7 @@ capabilities = []
 
 [[dependency]]
 name = "json_patch_guard"
-path = "../../packages/json_patch_guard/lib.nc"
+path = "../../ncp-packages/json_patch_guard/lib.nc"
 version = "0.1.0"
 checksum = "sha256:7062bb25d9550db7c1df002553c5cd6423fc8e232e2b8d44c91ed0f578a8c72c"
 hash = "fnv1a64:4cc499b482f3a141"
@@ -42,7 +42,7 @@ capabilities = []
 
 [[dependency]]
 name = "nc_connectors"
-path = "../../packages/nc_connectors/lib.nc"
+path = "../../ncp-packages/nc_connectors/lib.nc"
 version = "0.1.0"
 checksum = "sha256:ab64780be97725208e39048e1d1d566bf25b56935b4bb30356daccf8ae8520d1"
 hash = "fnv1a64:ac4d9a10b87df708"
@@ -50,7 +50,7 @@ capabilities = []
 
 [[dependency]]
 name = "nc_reflex"
-path = "../../packages/nc_reflex/lib.nc"
+path = "../../nomancry/packages/nc_reflex/lib.nc"
 version = "0.1.0"
 checksum = "sha256:ee70c6c5ae0dc90b302aadfdcf5276de680b2d18789273c636f68539aeb26368"
 hash = "fnv1a64:005e4f06118ffdb4"
@@ -58,7 +58,7 @@ capabilities = []
 
 [[dependency]]
 name = "oauth_scope"
-path = "../../packages/oauth_scope/lib.nc"
+path = "../../ncp-packages/oauth_scope/lib.nc"
 version = "0.1.0"
 checksum = "sha256:aaddc48d6e3afd99ef66eee8661495fb7bfb22a996650a2c8d7ab7b102899019"
 hash = "fnv1a64:0a6228102f7f3048"
@@ -66,7 +66,7 @@ capabilities = []
 
 [[dependency]]
 name = "sbom_manifest"
-path = "../../packages/sbom_manifest/lib.nc"
+path = "../../ncp-packages/sbom_manifest/lib.nc"
 version = "0.1.0"
 checksum = "sha256:9b1548fd4b0ffd235fcc18c8bc34e895437ab7e623aab82f7c2e9fb4efff5c19"
 hash = "fnv1a64:9ade48f7757017d4"
@@ -74,7 +74,7 @@ capabilities = []
 
 [[dependency]]
 name = "url_ssrf_guard"
-path = "../../packages/url_ssrf_guard/lib.nc"
+path = "../../ncp-packages/url_ssrf_guard/lib.nc"
 version = "0.1.0"
 checksum = "sha256:d50f77cc3db396ad4b19ca1fd3f31fdd1347db3d4654b72e8b7f53eb33dfe3d5"
 hash = "fnv1a64:d0514f5113f6d3f4"

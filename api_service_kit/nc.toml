@@ -4,12 +4,12 @@ version = "0.1.0"
 entry = "service.nc"
 
 [dependencies]
-http_client = "../../packages/http_client/lib.nc"
-http_router = "../../packages/http_router/lib.nc"
-http_guard = "../../packages/http_guard/lib.nc"
-obs_log = "../../packages/obs_log/lib.nc"
-openapi = "../../packages/openapi/lib.nc"
-env_config = "../../packages/env_config/lib.nc"
+http_client = "../../ncp-packages/http_client/lib.nc"
+http_router = "../../nomancry/packages/http_router/lib.nc"
+http_guard = "../../ncp-packages/http_guard/lib.nc"
+obs_log = "../../nomancry/packages/obs_log/lib.nc"
+openapi = "../../nomancry/packages/openapi/lib.nc"
+env_config = "../../nomancry/packages/env_config/lib.nc"
 
 [policy]
 allow = ["IO", "Net.Listen", "Deception.Tarpit"]

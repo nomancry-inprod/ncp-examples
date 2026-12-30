@@ -4,11 +4,11 @@ version = "0.1.0"
 entry = "lib.nc"
 
 [dependencies]
-cors_policy = "../../packages/cors_policy/lib.nc"
-csp_headers = "../../packages/csp_headers/lib.nc"
-webhook_sig = "../../packages/webhook_sig/lib.nc"
-idempotency_store = "../../packages/idempotency_store/lib.nc"
-http_problem = "../../packages/http_problem/lib.nc"
+cors_policy = "../../nomancry/packages/cors_policy/lib.nc"
+csp_headers = "../../ncp-packages/csp_headers/lib.nc"
+webhook_sig = "../../ncp-packages/webhook_sig/lib.nc"
+idempotency_store = "../../nomancry/packages/idempotency_store/lib.nc"
+http_problem = "../../nomancry/packages/http_problem/lib.nc"
 
 [policy]
 allow = []
