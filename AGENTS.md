@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Reference applications, starter kits, and integration examples for Nomancry (`nc v4.4.0`).
+Reference applications, starter kits, and integration examples for Nomancry (`nc v0.0.41`).
 
 ## Conventions
 
