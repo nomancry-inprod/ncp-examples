@@ -5,7 +5,7 @@
 ## Overview
 
 - Contains production-style starter kits (`api_service_kit`, `api_gateway_kit`, `production_service`, `prod_mcp_gateway`, `nc_c10k_prod_server`, `agent_tools`) and focused feature showcases (`nc_wave15_showcase`).
-- Targets `nomancry-inprod/nomancry` (`v0.0.41`) and `nomancry-inprod/ncp-packages`.
+- Targets `nomancry-inprod/nomancry` (`v0.0.44`) and `nomancry-inprod/ncp-packages`.
 - Intentional negative-test files (`bad_*.nc`, `buggy_contract.nc`, `cycle_*.nc`) are preserved as test fixtures.
 
 ## Links

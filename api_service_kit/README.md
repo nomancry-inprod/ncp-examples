@@ -1,6 +1,6 @@
 # Nomancry API Service Kit
 
-A multi-package reference backend starter written in **Nomancry v0.0.41** that composes five
+A multi-package reference backend starter written in **Nomancry v0.0.44** that composes five
 workspace packages instead of bundling their code into one file:
 
 - `GET /health`: `200 OK` JSON health check
